@@ -202,14 +202,4 @@
             </div>
         </div>
     </footer>
-
-    <script src="https://selfservetest.joinlumion.com/iframe/miashare-v1.js?v=4"></script>
-    <script>
-        window.addEventListener('DOMContentLoaded', function () {
-            new MiaShareAiLeadCapture({
-                subdomain: 'selfservetest',
-                widgetId: 'a3665887-9305-4a42-9c51-6cfd7fed2a0f',
-            });
-        });
-    </script>
 </x-layouts::app.header>
