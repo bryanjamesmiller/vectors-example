@@ -13,9 +13,10 @@ A trade school knowledge base demonstrating **in-database vector embeddings**, *
 
 ## 🌐 Live Demo
 
-The application is deployed live on **Laravel Cloud**:
+The application has two production instances on **Laravel Cloud** that share a database:
 
-🔗 **[https://vectors-example-production-jdol4y.laravel.cloud/](https://vectors-example-production-jdol4y.laravel.cloud/)**
+* **Production:** [https://vectors-example-production-jdol4y.laravel.cloud/](https://vectors-example-production-jdol4y.laravel.cloud/)
+* **Duplicate production:** [https://vectors-example-duplicate-production-acsqrm.laravel.cloud/](https://vectors-example-duplicate-production-acsqrm.laravel.cloud/)
 
 ---
 
